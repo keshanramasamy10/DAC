@@ -1,3 +1,4 @@
+
 # DAC
  INTERFACING DAC WITH 8086 KIT AND GENERATING SAWTOOTH AND SQUARE WAVEFORMS
 
@@ -82,17 +83,22 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 
 | Waveform  | Amplitude | Time period | 
 |-----------|-----------|-------------|
-| Sawtooth  |           |             | 
-| Square    |           |             |
+| Sawtooth  |   0.5V        |     256*T        | 
+| Square    |   0.5V        |     2*T        |
 ---
 
 ## Model Graph
 
-*(Insert graph/diagram here if available)*
+![WhatsApp Image 2026-03-10 at 9 29 56 AM](https://github.com/user-attachments/assets/b704b201-fe60-4bec-aa90-0e466abb69fa)
 
 
 
 ## OUTPUT IMAGE OF DAC(SAWTOOTH WAVE FROM DSO AND SQUARE WAVE FROM DSO)
+<img width="1051" height="1195" alt="image" src="https://github.com/user-attachments/assets/7a4c112b-f344-4f6d-91af-5646d3cae476" />
+
+
+##CALCULATION
+![Uploading image.png…]()
 
 
 
@@ -100,7 +106,3 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 ## Result
 
 Thus, the **DAC was interfaced with 8086** and different **waveforms** were successfully generated.
-
-
-
-
